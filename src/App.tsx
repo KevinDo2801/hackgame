@@ -55,14 +55,20 @@ const AppRoutes: React.FC = () => {
   );
 };
 
+const AppContent: React.FC = () => {
+  return (
+    <Router>
+      <div className="App">
+        <AppRoutes />
+      </div>
+    </Router>
+  );
+};
+
 function App() {
   return (
     <AuthProvider>
-      <Router>
-        <div className="App">
-          <AppRoutes />
-        </div>
-      </Router>
+      <AppContent />
     </AuthProvider>
   );
 }
