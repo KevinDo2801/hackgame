@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import Auth from './components/Auth/Auth';
 import Home from './components/Home';
+import StudyRoom from './components/StudyRoom/StudyRoom';
 import ProtectedRoute from './components/ProtectedRoute';
 import './App.css';
 
@@ -35,6 +36,14 @@ const AppRoutes: React.FC = () => {
         element={
           <ProtectedRoute>
             <Home />
+          </ProtectedRoute>
+        } 
+      />
+      <Route 
+        path="/study-room" 
+        element={
+          <ProtectedRoute>
+            <StudyRoom />
           </ProtectedRoute>
         } 
       />

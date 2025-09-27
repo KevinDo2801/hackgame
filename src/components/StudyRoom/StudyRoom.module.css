@@ -1,0 +1,566 @@
+/* Reset and Base Styles */
+.roomLayout {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #000000;
+  color: #FFFFFF;
+  line-height: 1.6;
+  overflow-x: hidden;
+  text-align: left;
+}
+
+.roomContainer {
+  display: flex;
+  height: 100vh;
+  background: #000000;
+}
+
+/* Sidebar (20%) */
+.sidebar {
+  width: 20%;
+  background: #111111;
+  border-right: 1px solid #1F1F1F;
+  padding: 24px 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-align: left;
+}
+
+.roomInfo {
+  border-bottom: 1px solid #1F1F1F;
+  padding-bottom: 24px;
+}
+
+.roomTopic {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+.roomStats {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.roomId, .roomTime {
+  font-size: 14px;
+  color: #B3B3B3;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: #FFFFFF;
+  margin-bottom: 16px;
+}
+
+/* Participants Section */
+.participantsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.participant {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.participant:hover {
+  background: #161616;
+}
+
+.participantAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #00FF99 0%, #00CCFF 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.participantInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.participantName {
+  font-size: 14px;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.participantStatus {
+  font-size: 12px;
+  color: #B3B3B3;
+}
+
+.participantStatus.online {
+  color: #00FF99;
+}
+
+.participantStatus.away {
+  color: #FFCC00;
+}
+
+.participantStatus.offline {
+  color: #777777;
+}
+
+/* Progress Section */
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background: #1F1F1F;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #00FF99 0%, #00CCFF 100%);
+  transition: width 0.3s ease;
+}
+
+.progressText {
+  font-size: 14px;
+  color: #B3B3B3;
+  text-align: left;
+}
+
+/* Main Content (60%) */
+.mainContent {
+  width: 60%;
+  background: #000000;
+  padding: 24px 32px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #1F1F1F;
+}
+
+.contentTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.filterButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.filterBtn {
+  padding: 8px 16px;
+  background: #1A1A1A;
+  border: 1px solid #333333;
+  border-radius: 6px;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterBtn:hover {
+  background: #222222;
+}
+
+.filterBtn.active {
+  background: linear-gradient(90deg, #00FF99 0%, #00CCFF 100%);
+  color: #000000;
+  border-color: transparent;
+}
+
+/* Tasks Container */
+.tasksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.taskCard {
+  background: #111111;
+  border: 1px solid #1F1F1F;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.2s ease;
+}
+
+.taskCard:hover {
+  background: #161616;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+.taskCard.locked {
+  background: #0A0A0A;
+  border-color: #0F0F0F;
+  opacity: 0.6;
+}
+
+.taskCard.locked:hover {
+  background: #0A0A0A;
+  box-shadow: none;
+}
+
+.taskHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.taskNumber {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #00FF99 0%, #00CCFF 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  flex-shrink: 0;
+}
+
+.taskCard.locked .taskNumber {
+  background: #333333;
+  color: #777777;
+}
+
+.taskInfo {
+  flex: 1;
+}
+
+.taskTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.taskCard.locked .taskTitle {
+  color: #777777;
+}
+
+.taskDescription {
+  font-size: 14px;
+  color: #B3B3B3;
+  line-height: 1.5;
+}
+
+.taskCard.locked .taskDescription {
+  color: #555555;
+}
+
+.taskStatus {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.taskStatus.completed {
+  background: rgba(0, 255, 153, 0.2);
+  color: #00FF99;
+  border: 1px solid rgba(0, 255, 153, 0.3);
+}
+
+.taskStatus.inProgress {
+  background: rgba(255, 204, 0, 0.2);
+  color: #FFCC00;
+  border: 1px solid rgba(255, 204, 0, 0.3);
+}
+
+.taskStatus.locked {
+  background: rgba(119, 119, 119, 0.2);
+  color: #777777;
+  border: 1px solid rgba(119, 119, 119, 0.3);
+}
+
+.taskActions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.markDoneBtn {
+  padding: 8px 16px;
+  background: linear-gradient(90deg, #00FF99 0%, #00CCFF 100%);
+  border: none;
+  border-radius: 8px;
+  color: #000000;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.markDoneBtn:hover {
+  background: linear-gradient(90deg, #00E68A 0%, #00B8E6 100%);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.markDoneBtn:active {
+  background: linear-gradient(90deg, #00CC77 0%, #009FCC 100%);
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.5);
+}
+
+.taskLink {
+  color: #00FF99;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.taskLink:hover {
+  color: #00CC77;
+}
+
+.lockedText {
+  color: #777777;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* Chat Panel (20%) */
+.chatPanel {
+  width: 20%;
+  background: #111111;
+  border-left: 1px solid #1F1F1F;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  text-align: left;
+}
+
+.chatHeader {
+  padding: 20px;
+  border-bottom: 1px solid #1F1F1F;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chatTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.onlineIndicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #B3B3B3;
+}
+
+.indicatorDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #00FF99;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.chatMessages {
+  flex: 1;
+  padding: 16px 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.message {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.messageAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #00FF99 0%, #00CCFF 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 600;
+  color: #000000;
+  flex-shrink: 0;
+}
+
+.messageContent {
+  flex: 1;
+}
+
+.messageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.messageSender {
+  font-size: 12px;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.messageTime {
+  font-size: 11px;
+  color: #777777;
+}
+
+.messageText {
+  font-size: 14px;
+  color: #B3B3B3;
+  line-height: 1.4;
+}
+
+.chatInputContainer {
+  padding: 20px;
+  border-top: 1px solid #1F1F1F;
+}
+
+.chatInputGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.chatInput {
+  flex: 1;
+  padding: 12px 16px;
+  background: #1A1A1A;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.chatInput:focus {
+  border-color: #00FF99;
+}
+
+.chatInput::placeholder {
+  color: #777777;
+}
+
+.chatSendBtn {
+  padding: 12px;
+  background: linear-gradient(90deg, #00FF99 0%, #00CCFF 100%);
+  border: none;
+  border-radius: 8px;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chatSendBtn:hover {
+  background: linear-gradient(90deg, #00E68A 0%, #00B8E6 100%);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.chatSendBtn:active {
+  background: linear-gradient(90deg, #00CC77 0%, #009FCC 100%);
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.5);
+}
+
+/* Scrollbar Styling */
+.sidebar::-webkit-scrollbar,
+.mainContent::-webkit-scrollbar,
+.chatMessages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track,
+.mainContent::-webkit-scrollbar-track,
+.chatMessages::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+.sidebar::-webkit-scrollbar-thumb,
+.mainContent::-webkit-scrollbar-thumb,
+.chatMessages::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover,
+.mainContent::-webkit-scrollbar-thumb:hover,
+.chatMessages::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 25%;
+  }
+  
+  .mainContent {
+    width: 50%;
+  }
+  
+  .chatPanel {
+    width: 25%;
+  }
+}
+
+@media (max-width: 768px) {
+  .roomContainer {
+    flex-direction: column;
+  }
+  
+  .sidebar, .mainContent, .chatPanel {
+    width: 100%;
+    height: auto;
+  }
+  
+  .chatPanel {
+    height: 300px;
+  }
+}

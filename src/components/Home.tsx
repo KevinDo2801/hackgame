@@ -11,13 +11,15 @@ const Home: React.FC = () => {
   const handleSearch = () => {
     if (studyInput.trim()) {
       console.log('Searching for:', studyInput);
-      // TODO: Implement search functionality
+      // Navigate to study room when user types anything
+      navigate('/study-room');
     }
   };
 
   const handleStartSession = () => {
     console.log('Starting study session');
-    // TODO: Implement start session functionality
+    // Navigate to study room when starting a session
+    navigate('/study-room');
   };
 
   const handleLogout = async () => {
