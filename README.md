@@ -1,4 +1,23 @@
-# Getting Started with Create React App
+# StudyPartner - Find Study Partners Instantly
+
+A modern React TypeScript application that helps students find study partners instantly. Built with React, TypeScript, and modern CSS with a beautiful dark theme design.
+
+## Features
+
+- **Modern UI/UX**: Clean, responsive design with dark theme
+- **TypeScript Support**: Full TypeScript implementation for better development experience
+- **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
+- **Accessibility**: Built with accessibility in mind, including keyboard navigation and screen reader support
+- **Google Fonts**: Uses Inter font family for a modern, clean look
+
+## Tech Stack
+
+- React 19.1.1
+- TypeScript
+- CSS Modules
+- Create React App
+
+## Getting Started
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 

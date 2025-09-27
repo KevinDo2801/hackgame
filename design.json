@@ -1,0 +1,147 @@
+{
+  "elementStyling": {
+    "global": {
+      "background": {
+        "primary": "#000000", 
+        "secondary": "#0A0A0A"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#B3B3B3",
+        "highlight": "#00FF99",
+        "link": "#00FF99",
+        "muted": "#8A8A8A"
+      }
+    },
+    "cards": {
+      "background": "#111111",
+      "border": "1px solid #1F1F1F",
+      "radius": "12px",
+      "shadow": "0 4px 12px rgba(0, 0, 0, 0.35)",
+      "hover": {
+        "background": "#161616",
+        "shadow": "0 6px 16px rgba(0,0,0,0.4)"
+      },
+      "content": {
+        "text": "#FFFFFF",
+        "subtext": "#B3B3B3",
+        "icons": {
+          "fill": "#00FF99",
+          "background": "transparent",
+          "hover": {
+            "fill": "#00CC77"
+          }
+        }
+      }
+    },
+    "buttons": {
+      "primary": {
+        "background": "linear-gradient(90deg, #00FF99 0%, #00CCFF 100%)",
+        "text": "#FFFFFF",
+        "radius": "8px",
+        "shadow": "0 2px 6px rgba(0, 0, 0, 0.25)",
+        "hover": {
+          "background": "linear-gradient(90deg, #00E68A 0%, #00B8E6 100%)",
+          "shadow": "0 4px 10px rgba(0, 0, 0, 0.35)"
+        },
+        "active": {
+          "background": "linear-gradient(90deg, #00CC77 0%, #009FCC 100%)",
+          "shadow": "inset 0 2px 6px rgba(0,0,0,0.5)"
+        },
+        "disabled": {
+          "background": "#333333",
+          "text": "#777777",
+          "shadow": "none"
+        },
+        "focus": {
+          "outline": "2px solid #00FF99"
+        }
+      },
+      "secondary": {
+        "background": "#1A1A1A",
+        "border": "1px solid #333333",
+        "text": "#FFFFFF",
+        "hover": {
+          "background": "#222222"
+        }
+      },
+      "demo": {
+        "background": "#222222",
+        "text": "#FFFFFF",
+        "icon": "#FFCC00",
+        "hover": {
+          "background": "#2A2A2A"
+        }
+      }
+    },
+    "navigation": {
+      "background": "#000000",
+      "text": {
+        "default": "#FFFFFF",
+        "hover": "#00FF99",
+        "active": "#00CCFF"
+      },
+      "buttons": {
+        "login": {
+          "background": "#1A1A1A",
+          "text": "#FFFFFF",
+          "hover": {
+            "background": "#222222"
+          }
+        },
+        "cta": {
+          "background": "#00FF99",
+          "text": "#000000",
+          "hover": {
+            "background": "#00E68A"
+          }
+        }
+      }
+    },
+    "icons": {
+      "default": "#00FF99",
+      "container": "transparent",
+      "hover": "#00CC77",
+      "inactive": "#666666"
+    },
+    "gradients": {
+      "heroHighlight": "linear-gradient(90deg, #00FF99 0%, #00CCFF 100%)",
+      "demoHighlight": "linear-gradient(90deg, #FF00CC 0%, #9900FF 100%)"
+    }
+  },
+  "componentStates": {
+    "cards": {
+      "default": {
+        "background": "#111111",
+        "border": "#1F1F1F"
+      },
+      "hover": {
+        "background": "#161616"
+      }
+    },
+    "buttons": {
+      "primary": {
+        "default": "linear-gradient(90deg, #00FF99 0%, #00CCFF 100%)",
+        "hover": "linear-gradient(90deg, #00E68A 0%, #00B8E6 100%)",
+        "active": "linear-gradient(90deg, #00CC77 0%, #009FCC 100%)",
+        "disabled": "#333333"
+      }
+    }
+  },
+  "rules": {
+    "doNot": {
+      "cards": [
+        "DO NOT apply button gradient backgrounds on cards",
+        "DO NOT apply shadows to card content (only card containers)"
+      ],
+      "buttons": [
+        "DO NOT use card gradients on buttons",
+        "DO NOT replace text highlight color with button hover color"
+      ],
+      "icons": [
+        "DO NOT apply gradients to icons (solid color only)",
+        "DO NOT use text highlight green for inactive icons"
+      ]
+    }
+  }
+}
